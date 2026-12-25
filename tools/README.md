@@ -1,17 +1,29 @@
-# Générateur des visuels du profil
+# Générateur du profil
 
-Les images de `../assets/` sont des SVG générés par ces scripts. Le texte y est vectorisé
-(mis en forme avec HarfBuzz) pour s'afficher à l'identique partout sur GitHub.
+Le `README.md` du profil et les images de `../assets/` sont générés par `build.py`, dans la
+direction visuelle du portfolio : fond blanc, encre noire, un seul accent orange, Geist et
+Geist Mono. Le texte des SVG est vectorisé (mis en forme avec HarfBuzz) pour s'afficher à
+l'identique partout sur GitHub.
 
-Pour modifier un texte (projet, parcours, compétences…), éditez `build.py`
-(constantes `PROJECTS`, `VALUES`, `TIMELINE`, `STACK`, `HEADERS`), puis régénérez :
+Chaque visuel existe en quatre variantes, choisies par la balise `<picture>` du README :
+
+| Fichier | Affiché |
+|---|---|
+| `nom.svg` | bureau, thème clair |
+| `nom-dark.svg` | bureau, thème sombre |
+| `nom-m.svg` | mobile (≤ 600 px), thème clair |
+| `nom-m-dark.svg` | mobile, thème sombre |
+
+Pour modifier un contenu (projet, parcours, compétences…), éditez les constantes de `build.py`
+(`CASES`, `PILLARS`, `WORKS`, `LABO`, `EXPERIENCE`, `FORMATION`, `STACK`, `HEADERS`), puis :
 
 ```bash
 pip install -r requirements.txt
 cd tools
-python build.py ../assets    # versions bureau (1200 px) + boutons
-python mobile.py ../assets   # versions mobiles (*-m.svg) + en-têtes de section
+python build.py    # réécrit ../assets/*.svg et ../README.md
 ```
 
-Les polices (Instrument Serif, Manrope, JetBrains Mono — licence OFL) sont téléchargées
-dans `tools/fonts/` au premier lancement.
+Ne modifiez pas `README.md` à la main : il est réécrit à chaque génération.
+
+Les polices (Geist et Geist Mono, licence OFL) sont téléchargées depuis le portfolio au premier
+lancement, puis figées en graisses statiques dans `tools/fonts/`.
