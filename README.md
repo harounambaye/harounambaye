@@ -17,7 +17,7 @@
   <a href="https://wa.me/221774733990"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-whatsapp-dark.svg" /><img src="assets/btn-whatsapp.svg" height="52" alt="WhatsApp : +221 77 473 39 90" /></picture></a>
 </p>
 
-Je suis **Harouna MBAYE**, AI engineer, avec une solide base en data analytics et en business intelligence. Je conçois des systèmes qui s'expliquent, se mesurent et laissent la décision finale à l'humain : agents IA supervisés, assistants vocaux, entrepôts de données sur Microsoft Fabric. Développeur fullstack chez SIAGE Conseils, Master 2 Business Intelligence (UCAD) et parcours Intelligence artificielle à la Sonatel Academy.
+Je suis **Harouna MBAYE**, AI engineer, avec une solide base en data analytics et en business intelligence. Je conçois des systèmes qui s'expliquent, se mesurent et laissent la décision finale à l'humain : agents IA supervisés, assistants vocaux, entrepôts de données sur Microsoft Fabric. Ancien développeur fullstack chez SIAGE Conseils, Master 2 Business Intelligence (UCAD) et parcours Intelligence artificielle à la Sonatel Academy.
 
 <br/>
 

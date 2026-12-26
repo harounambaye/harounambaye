@@ -772,7 +772,7 @@ def readme(titles):
     b.append(f'Je suis **{NAME}**, AI engineer, avec une solide base en data analytics et en business intelligence. '
              "Je conçois des systèmes qui s'expliquent, se mesurent et laissent la décision finale à l'humain : "
              'agents IA supervisés, assistants vocaux, entrepôts de données sur Microsoft Fabric. '
-             'Développeur fullstack chez SIAGE Conseils, Master 2 Business Intelligence (UCAD) et parcours '
+             'Ancien développeur fullstack chez SIAGE Conseils, Master 2 Business Intelligence (UCAD) et parcours '
              'Intelligence artificielle à la Sonatel Academy.\n')
     b.append('<br/>\n')
     b.append(pic('h-travaux', esc(titles['h-travaux'])) + '\n')
